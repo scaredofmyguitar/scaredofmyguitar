@@ -8,7 +8,7 @@
 
 
 
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ԋe⠀⠀,⠀ **hყmn** ㅤ ㅤ𓏲𝄢
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ԋe⠀⠀,⠀ **tԋeყ** ㅤ ㅤ𓏲𝄢
 
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ [ρrɳs ραgҽ](https://en.pronouns.page/@lihymn)⠀⠀⠀⠀[αtα](https://patchesofviolet.atabook.org)⠀⠀⠀⠀[sƚrαw ραgҽ](https://lemonboynme.straw.page)
 
